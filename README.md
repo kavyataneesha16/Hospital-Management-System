@@ -1,4 +1,4 @@
-<img width="967" height="758" alt="Screenshot 2026-12-06 185708" src="https://github.com/user-attachments/assets/6e086129-f208-48f4-87a3-904bbc45beca" /># Hospital-Management-System
+Hospital-Management-System
 
 # Reg No:212225220050
 # Name:KAVYA G
